@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Página Personal - Francisco Federico Murillo Villareal</title>
+</head>
+
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header>
+        <h1>Francisco Federico Murillo Villareal</h1>
+        <p>Ingeniero de Producción | Analítica e Ingeniería </p>
+
+        <!-- ===== MENÚ DE NAVEGACIÓN ===== -->
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ===== CONTENIDO PRINCIPAL ===== -->
+    <main id="inicio">
+
+        <!-- ===== SECCIÓN SOBRE MÍ ===== -->
+        <section id="sobre-mi">
+            <h2>Sobre mí</h2>
+
+            <img 
+                src="fotos/Foto_francisco.jpg" 
+                alt="Foto de Francisco Murillo" 
+                width="200"
+            >
+
+            <p>
+                Soy ingeniero de producción con interés en la analítica de datos,
+                la optimización de procesos y el desarrollo de soluciones tecnológicas Inteligencia artificial, aplicada a mi trabajo.
+                Me gusta aprender sobre programación y mejorar continuamente mis habilidades.
+                Me apasiona la tecnología y su aplicación para resolver problemas en el ámbito de la producción y la ingeniería.
+                Me gusta la programación, el análisis de datos y la optimización de procesos. En mi tiempo libre, disfruto aprendiendo nuevas tecnologías y mejorando mis habilidades en estas áreas.
+            </p>
+        </section>
+
+        <!-- ===== SECCIÓN TABLA DE HABILIDADES ===== -->
+        <section id="habilidades">
+            <h2>Tabla de Habilidades</h2>
+
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Habilidad</th>
+                        <th>Nivel</th>
+                        <th>Años de experiencia</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>HTML</td>
+                        <td>Básico</td>
+                        <td>1</td>
+                    </tr>
+                    <tr>
+                        <td>Excel</td>
+                        <td>Intermedio</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <td>Análisis de datos</td>
+                        <td>Intermedio</td>
+                        <td>2</td>
+                    </tr>
+                    <tr>
+                        <td>Inteligencia artificial</td>
+                        <td>Básico</td>
+                        <td>1</td>
+                    </tr>
+                        <td>Optimización de procesos</td>
+                        <td>Intermedio</td>
+                        <td>4</td>
+                    </tr>
+                        <td>Programación</td>
+                        <td>Básico</td> 
+                        <td>1</td>
+                    </tr>
+                    <tr>
+                        <td>Gestión de proyectos</td>
+                        <td>Intermedio</td>
+                        <td>3</td>
+                    </tr>
+
+                </tbody>
+            </table>
+        </section>
+
+        <!-- ===== SECCIÓN FORMULARIO DE CONTACTO ===== -->
+        <section id="contacto">
+            <h2>Formulario de Contacto</h2>
+
+            <form>
+                <label for="nombre">Nombre:</label><br>
+                <input 
+                    type="text" 
+                    id="nombre" 
+                    name="nombre" 
+                    required 
+                    minlength="3"
+                ><br><br>
+
+                <label for="email">Correo electrónico:</label><br>
+                <input 
+                    type="email" 
+                    id="email" 
+                    name="email" 
+                    required
+                ><br><br>
+
+                <label for="mensaje">Mensaje:</label><br>
+                <textarea 
+                    id="mensaje" 
+                    name="mensaje" 
+                    required 
+                    minlength="10"
+                ></textarea><br><br>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <p>© 2025 Francisco Murillo – Todos los derechos reservados</p>
+    </footer>
+
+</body>
+</html>
